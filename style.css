@@ -1,0 +1,135 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #ffd6e7,
+        #fff0f6,
+        #ffb6d5
+    );
+}
+
+.website {
+    width: 90%;
+    max-width: 550px;
+    position: relative;
+    z-index: 2;
+}
+
+.screen {
+    display: none;
+    text-align: center;
+    padding: 45px 30px;
+
+    background: rgba(255,255,255,0.78);
+    border: 1px solid white;
+    border-radius: 30px;
+
+    box-shadow: 0 20px 50px #e7549040;
+    backdrop-filter: blur(12px);
+}
+
+.screen.active {
+    display: block;
+    animation: enter 0.7s ease;
+}
+
+.emoji {
+    font-size: 65px;
+    margin-bottom: 20px;
+    animation: float 2s infinite ease-in-out;
+}
+
+h1 {
+    color: #e83e80;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #87445f;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+button {
+    border: none;
+    padding: 15px 28px;
+    border-radius: 40px;
+
+    background: linear-gradient(
+        135deg,
+        #ff75aa,
+        #ed3982
+    );
+
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 20px;
+
+    box-shadow: 0 8px 20px #ed398255;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.04);
+}
+
+.signature {
+    margin-top: 25px;
+    font-style: italic;
+}
+
+#finalMessage {
+    color: #e83e80;
+    font-weight: 600;
+}
+
+@keyframes enter {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@media(max-width:480px) {
+    .screen {
+        padding: 35px 20px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+}

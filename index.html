@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Sullu 💗</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="hearts" id="hearts"></div>
+
+    <main class="website">
+
+        <!-- SCREEN 1 -->
+        <section class="screen active" id="screen1">
+
+            <div class="emoji">💌</div>
+
+            <h1>Hey Sullu!</h1>
+
+            <p>
+                I made something special for you.
+                Will you give me a minute? 🥺
+            </p>
+
+            <button onclick="nextScreen(2)">
+                Open My Letter 💗
+            </button>
+
+        </section>
+
+
+        <!-- SCREEN 2 -->
+        <section class="screen" id="screen2">
+
+            <div class="emoji">🥺</div>
+
+            <h1>I'm Really Sorry</h1>
+
+            <p>
+                Mujhe pata hai mujhse galti hui hai.
+                I'm genuinely sorry.
+            </p>
+
+            <p>
+                Tu mere liye bahut special hai
+                aur main apni friendship khona nahi chahta. ❤️
+            </p>
+
+            <button onclick="nextScreen(3)">
+                Read More 💌
+            </button>
+
+        </section>
+
+
+        <!-- SCREEN 3 -->
+        <section class="screen" id="screen3">
+
+            <div class="emoji">🌷</div>
+
+            <h1>Our Friendship</h1>
+
+            <p>
+                Some friendships are really special.
+                And yours is one of them.
+            </p>
+
+            <p>
+                I value you and our friendship.
+                I hope we can smile together again. 💗
+            </p>
+
+            <button onclick="nextScreen(4)">
+                One Last Thing... ✨
+            </button>
+
+        </section>
+
+
+        <!-- SCREEN 4 -->
+        <section class="screen" id="screen4">
+
+            <div class="emoji">💖</div>
+
+            <h1>Sullu, Can We Start Again?</h1>
+
+            <p>
+                No pressure. I just hope
+                we can make things better.
+            </p>
+
+            <button onclick="showMessage()">
+                Let's Try Again 💗
+            </button>
+
+            <p id="finalMessage"></p>
+
+            <p class="signature">
+                From: me hu kon ❤️
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
